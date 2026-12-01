@@ -1,22 +1,5 @@
 {
  "out": {
-  "3102530": {
-   "player_id": 3102530,
-   "name": "Jusuf Nurkic",
-   "pro_team_id": 26,
-   "positions": [
-    "C"
-   ],
-   "value": 22.07,
-   "info": {
-    "since": "2026-11-20",
-    "min_date": "2026-11-27",
-    "max_date": "2026-11-27",
-    "text": "Nurkic (foot) has been cleared for on-court work and will be re-evaluated in one week.",
-    "kind": "weeks"
-   },
-   "headline": "Nurkic (foot) has been cleared for on-court work and will be re-evaluated in one week."
-  },
   "3102531": {
    "player_id": 3102531,
    "name": "Kristaps Porzingis",
@@ -70,23 +53,6 @@
    },
    "headline": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN."
   },
-  "4279888": {
-   "player_id": 4279888,
-   "name": "Ja Morant",
-   "pro_team_id": 22,
-   "positions": [
-    "PG"
-   ],
-   "value": 34.4,
-   "info": {
-    "since": "2026-10-30",
-    "min_date": "2026-11-27",
-    "max_date": "2026-11-27",
-    "text": "Morant has been diagnosed with a Grade 2 left hamstring strain and is expected to miss four weeks, Portland announced Friday.",
-    "kind": "weeks"
-   },
-   "headline": "Morant has been diagnosed with a Grade 2 left hamstring strain and is expected to miss four weeks, Portland announced Friday."
-  },
   "4432573": {
    "player_id": 4432573,
    "name": "Paolo Banchero",
@@ -95,15 +61,15 @@
     "PF",
     "SF"
    ],
-   "value": 43.15,
+   "value": 28.05,
    "info": {
-    "since": "2026-10-24",
-    "min_date": "2026-11-21",
-    "max_date": "2026-12-05",
-    "text": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
+    "since": "2026-11-29",
+    "min_date": "2027-01-10",
+    "max_date": "2027-01-10",
+    "text": "He was initially expected to miss between four and six weeks, and, barring any setbacks, it appears likely he'll return within that window.",
     "kind": "weeks"
    },
-   "headline": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports."
+   "headline": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports."
   },
   "4433255": {
    "player_id": 4433255,
@@ -122,23 +88,6 @@
     "kind": "weeks"
    },
    "headline": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-  },
-  "4433621": {
-   "player_id": 4433621,
-   "name": "Jalen Duren",
-   "pro_team_id": 8,
-   "positions": [
-    "C"
-   ],
-   "value": 34.8,
-   "info": {
-    "since": "2026-11-08",
-    "min_date": "2026-11-22",
-    "max_date": "2026-11-22",
-    "text": "Duren (hamstring) has begun on-court activity and will be re-evaluated in two weeks, Hunter Patterson of The Athletic reports.",
-    "kind": "weeks"
-   },
-   "headline": "Duren (hamstring) has begun on-court activity and will be re-evaluated in two weeks, Hunter Patterson of The Athletic reports."
   },
   "4594268": {
    "player_id": 4594268,
@@ -183,7 +132,7 @@
    "positions": [
     "PG"
    ],
-   "value": 19.84,
+   "value": 12.9,
    "info": {
     "since": "2026-11-24",
     "min_date": "2026-12-08",
@@ -211,24 +160,6 @@
    },
    "headline": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks."
   },
-  "4431675": {
-   "player_id": 4431675,
-   "name": "Trendon Watford",
-   "pro_team_id": 3,
-   "positions": [
-    "PF",
-    "SF"
-   ],
-   "value": 16.0,
-   "info": {
-    "since": "2026-11-26",
-    "min_date": "2026-12-14",
-    "max_date": "2026-12-14",
-    "text": "Watford could be on the verge of making his return to the hardwood Friday after missing each of New Orleans' last nine games.",
-    "kind": "weeks"
-   },
-   "headline": "Watford (ankle) is probable for Friday's game against the Clippers."
-  },
   "3975": {
    "player_id": 3975,
    "name": "Stephen Curry",
@@ -236,15 +167,15 @@
    "positions": [
     "PG"
    ],
-   "value": 43.78,
+   "value": 28.46,
    "info": {
-    "since": "2026-11-12",
-    "min_date": "2026-11-26",
-    "max_date": "2026-11-26",
-    "text": "Curry has been diagnosed with an oblique abdominal tear and will be re-evaluated in two weeks, Shams Charania of ESPN reports.",
+    "since": "2026-11-28",
+    "min_date": "2026-12-04",
+    "max_date": "2026-12-04",
+    "text": "Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports Curry has already missed each of Golden State's last six contests after suffering an oblique abdominal tear Nov.",
     "kind": "weeks"
    },
-   "headline": "Curry has been diagnosed with an oblique abdominal tear and will be re-evaluated in two weeks, Shams Charania of ESPN reports."
+   "headline": "Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports"
   },
   "3907497": {
    "player_id": 3907497,
@@ -254,7 +185,7 @@
     "PG",
     "SG"
    ],
-   "value": 32.63,
+   "value": 21.21,
    "info": {
     "since": "2026-11-13",
     "min_date": "2026-11-27",
@@ -272,7 +203,7 @@
     "PF",
     "SF"
    ],
-   "value": 33.1,
+   "value": 21.52,
    "info": {
     "since": "2026-11-11",
     "min_date": "2026-12-11",
@@ -289,7 +220,7 @@
    "positions": [
     "SF"
    ],
-   "value": 33.52,
+   "value": 21.79,
    "info": {
     "since": "2026-11-12",
     "min_date": "2026-12-10",
@@ -307,7 +238,7 @@
     "PG",
     "SG"
    ],
-   "value": 29.37,
+   "value": 19.09,
    "info": {
     "since": "2026-11-17",
     "min_date": "2026-12-15",
@@ -317,42 +248,6 @@
    },
    "headline": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
   },
-  "3157465": {
-   "player_id": 3157465,
-   "name": "Duncan Robinson",
-   "pro_team_id": 8,
-   "positions": [
-    "SF",
-    "SG"
-   ],
-   "value": 27.25,
-   "info": {
-    "since": "2026-11-17",
-    "min_date": "2026-11-24",
-    "max_date": "2026-11-24",
-    "text": "Robinson will be re-evaluated in one week due to a left quadriceps strain, Coty M.",
-    "kind": "weeks"
-   },
-   "headline": "Robinson will be re-evaluated in one week due to a left quadriceps strain, Coty M. Davis of The Detroit News reports."
-  },
-  "4066457": {
-   "player_id": 4066457,
-   "name": "Austin Reaves",
-   "pro_team_id": 13,
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "value": 40.04,
-   "info": {
-    "since": "2026-11-19",
-    "min_date": "2026-12-03",
-    "max_date": "2026-12-31",
-    "text": "Given that Reaves' workout went \"well\" and the injury has been classified as a \"heel bruise,\" we'd take the \"no timetable\" comment from Redick with a grain of salt.",
-    "kind": "indefinite"
-   },
-   "headline": "Head coach JJ Redick said Reaves' (heel) pregame workout went \"well,\" but he remains without an official timetable to return, Daniel Starkand of LakersNation.com reports."
-  },
   "4395625": {
    "player_id": 4395625,
    "name": "RJ Barrett",
@@ -361,7 +256,7 @@
     "SF",
     "SG"
    ],
-   "value": 33.7,
+   "value": 21.91,
    "info": {
     "since": "2026-11-19",
     "min_date": "2026-12-03",
@@ -388,24 +283,6 @@
    },
    "headline": "Lively (foot) is out for Wednesday's game against the Warriors."
   },
-  "5037871": {
-   "player_id": 5037871,
-   "name": "Dylan Harper",
-   "pro_team_id": 24,
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "value": 34.25,
-   "info": {
-    "since": "2026-11-26",
-    "min_date": "2026-12-10",
-    "max_date": "2026-12-17",
-    "text": "19 suggesting he was set to miss two to three weeks due to a left hip external rotator strain.",
-    "kind": "weeks"
-   },
-   "headline": "Harper (hip) is questionable for Friday's game against the Lakers."
-  },
   "5279130": {
    "player_id": 5279130,
    "name": "Nolan Traore",
@@ -413,7 +290,7 @@
    "positions": [
     "PG"
    ],
-   "value": 17.42,
+   "value": 15.32,
    "info": {
     "since": "2026-11-23",
     "min_date": "2027-01-18",
@@ -430,7 +307,7 @@
    "positions": [
     "PF"
    ],
-   "value": 14.95,
+   "value": 14.25,
    "info": {
     "since": "2026-11-23",
     "min_date": "2026-12-07",
@@ -440,24 +317,6 @@
    },
    "headline": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
   },
-  "3135045": {
-   "player_id": 3135045,
-   "name": "Grayson Allen",
-   "pro_team_id": 30,
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "value": 26.29,
-   "info": {
-    "since": "2026-11-15",
-    "min_date": "2026-11-19",
-    "max_date": "2026-11-19",
-    "text": "Allen will shift back to the bench after starting the previous three contests with Brandon Miller (groin) returning from a two-game absence.",
-    "kind": "weeks"
-   },
-   "headline": "Allen is not listed in the starting lineup for Sunday's game against the Clippers, Tomer Azarly of ClutchPoints.com reports."
-  },
   "5041935": {
    "player_id": 5041935,
    "name": "Cameron Boozer",
@@ -465,7 +324,7 @@
    "positions": [
     "PF"
    ],
-   "value": 35.53,
+   "value": 22.93,
    "info": {
     "since": "2026-11-23",
     "min_date": "2026-12-21",
@@ -483,7 +342,7 @@
     "PF",
     "SF"
    ],
-   "value": 40.04,
+   "value": 26.03,
    "info": {
     "since": "2026-11-24",
     "min_date": "2026-12-01",
@@ -503,13 +362,65 @@
    ],
    "value": 31.99,
    "info": {
-    "since": "2026-11-26",
-    "min_date": "2026-12-02",
-    "max_date": "2026-12-02",
-    "text": "Brown has been out for just three games this season, but if he's forced to miss more time, Dean Wade could see an uptick in his playing time.",
+    "since": "2026-11-27",
+    "min_date": "2026-12-01",
+    "max_date": "2026-12-01",
+    "text": "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports.",
     "kind": "weeks"
    },
-   "headline": "Brown (hamstring) is out for Friday's game against the Pacers."
+   "headline": "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports."
+  },
+  "3133628": {
+   "player_id": 3133628,
+   "name": "Myles Turner",
+   "pro_team_id": 15,
+   "positions": [
+    "C"
+   ],
+   "value": 27.78,
+   "info": {
+    "since": "2026-11-30",
+    "min_date": "2027-01-11",
+    "max_date": "2027-01-11",
+    "text": "An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks, Marc J.",
+    "kind": "weeks"
+   },
+   "headline": "The Bucks announced Monday that Turner sustained a sprained right MCL during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks, Marc J. Spears of ESPN.com reports."
+  },
+  "4396993": {
+   "player_id": 4396993,
+   "name": "Tyrese Haliburton",
+   "pro_team_id": 11,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 32.79,
+   "info": {
+    "since": "2026-11-30",
+    "min_date": "2027-01-01",
+    "max_date": "2027-01-01",
+    "text": "Haliburton is ready to return to action after missing 16 games with a left hamstring strain.",
+    "kind": "weeks"
+   },
+   "headline": "Haliburton (hamstring) will play in Tuesday's game against the Cavaliers, Tony East of Forbes.com reports."
+  },
+  "5214640": {
+   "player_id": 5214640,
+   "name": "Kasparas Jakucionis",
+   "pro_team_id": 15,
+   "positions": [
+    "PG"
+   ],
+   "value": 14.02,
+   "info": {
+    "since": "2026-11-29",
+    "min_date": "2026-12-03",
+    "max_date": "2026-12-03",
+    "text": "Jakucionis is set to return from a two-game absence due to an ankle injury.",
+    "kind": "weeks"
+   },
+   "headline": "Jakucionis (ankle) isn't listed on the injury report for Monday's game against the Spurs."
   }
  }
 }
