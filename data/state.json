@@ -61,7 +61,7 @@
     "PF",
     "SF"
    ],
-   "value": 43.15,
+   "value": 28.05,
    "info": {
     "since": "2026-11-29",
     "min_date": "2027-01-10",
@@ -132,7 +132,7 @@
    "positions": [
     "PG"
    ],
-   "value": 19.84,
+   "value": 12.9,
    "info": {
     "since": "2026-11-24",
     "min_date": "2026-12-08",
@@ -167,7 +167,7 @@
    "positions": [
     "PG"
    ],
-   "value": 43.78,
+   "value": 28.46,
    "info": {
     "since": "2026-11-28",
     "min_date": "2026-12-04",
@@ -180,12 +180,12 @@
   "3907497": {
    "player_id": 3907497,
    "name": "Dejounte Murray",
-   "pro_team_id": 3,
+   "pro_team_id": 21,
    "positions": [
     "PG",
     "SG"
    ],
-   "value": 32.63,
+   "value": 21.21,
    "info": {
     "since": "2026-11-13",
     "min_date": "2026-11-27",
@@ -220,7 +220,7 @@
    "positions": [
     "SF"
    ],
-   "value": 33.52,
+   "value": 21.79,
    "info": {
     "since": "2026-11-12",
     "min_date": "2026-12-10",
@@ -238,7 +238,7 @@
     "PG",
     "SG"
    ],
-   "value": 29.37,
+   "value": 19.09,
    "info": {
     "since": "2026-11-17",
     "min_date": "2026-12-15",
@@ -256,7 +256,7 @@
     "SF",
     "SG"
    ],
-   "value": 33.7,
+   "value": 21.91,
    "info": {
     "since": "2026-11-19",
     "min_date": "2026-12-03",
@@ -290,7 +290,7 @@
    "positions": [
     "PG"
    ],
-   "value": 23.57,
+   "value": 15.32,
    "info": {
     "since": "2026-11-23",
     "min_date": "2027-01-18",
@@ -307,7 +307,7 @@
    "positions": [
     "PF"
    ],
-   "value": 21.92,
+   "value": 14.25,
    "info": {
     "since": "2026-11-23",
     "min_date": "2026-12-07",
@@ -324,7 +324,7 @@
    "positions": [
     "PF"
    ],
-   "value": 35.27,
+   "value": 22.93,
    "info": {
     "since": "2026-11-23",
     "min_date": "2026-12-21",
@@ -342,7 +342,7 @@
     "PF",
     "SF"
    ],
-   "value": 40.04,
+   "value": 26.03,
    "info": {
     "since": "2026-11-24",
     "min_date": "2026-12-01",
@@ -404,23 +404,41 @@
    },
    "headline": "Jakucionis (ankle) isn't listed on the injury report for Monday's game against the Spurs."
   },
-  "3062679": {
-   "player_id": 3062679,
-   "name": "Josh Hart",
-   "pro_team_id": 18,
+  "3064440": {
+   "player_id": 3064440,
+   "name": "Zach LaVine",
+   "pro_team_id": 23,
    "positions": [
     "SF",
     "SG"
    ],
-   "value": 31.61,
+   "value": 20.8,
    "info": {
-    "since": "2026-11-29",
-    "min_date": "2026-12-07",
-    "max_date": "2026-12-07",
-    "text": "OG Anunoby is set to return from a four-game absence with a calf injury of his own, but with Hart now sidelined, Landry Shamet should remain in the starting lineup.",
+    "since": "2026-12-02",
+    "min_date": "2026-12-16",
+    "max_date": "2026-12-16",
+    "text": "He'll be reevaluated in approximately two weeks, when the Kings will provide further updates on LaVine's recovery.",
     "kind": "weeks"
    },
-   "headline": "Hart (calf) won't play in Sunday's game against the Hawks."
+   "headline": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
+  },
+  "4396993": {
+   "player_id": 4396993,
+   "name": "Tyrese Haliburton",
+   "pro_team_id": 11,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 39.61,
+   "info": {
+    "since": "2026-12-02",
+    "min_date": "2027-01-03",
+    "max_date": "2027-01-03",
+    "text": "As expected, Haliburton will sit out the second leg of this back-to-back set after posting 12 points, six assists and two rebounds across 16 minutes in his return from a 16-game absence due to a left hamstring injury Tuesday.",
+    "kind": "weeks"
+   },
+   "headline": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks."
   }
  }
 }
