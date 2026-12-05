@@ -63,13 +63,13 @@
    ],
    "value": 43.15,
    "info": {
-    "since": "2026-11-29",
-    "min_date": "2027-01-10",
-    "max_date": "2027-01-10",
-    "text": "He was initially expected to miss between four and six weeks, and, barring any setbacks, it appears likely he'll return within that window.",
-    "kind": "weeks"
+    "since": "2026-12-04",
+    "min_date": "2026-12-18",
+    "max_date": "2027-01-15",
+    "text": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+    "kind": "indefinite"
    },
-   "headline": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports."
+   "headline": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports."
   },
   "4433255": {
    "player_id": 4433255,
@@ -439,6 +439,24 @@
     "kind": "weeks"
    },
    "headline": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks."
+  },
+  "4592829": {
+   "player_id": 4592829,
+   "name": "Quenton Jackson",
+   "pro_team_id": 11,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 22.52,
+   "info": {
+    "since": "2026-12-04",
+    "min_date": "2027-02-12",
+    "max_date": "2027-02-26",
+    "text": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+    "kind": "weeks"
+   },
+   "headline": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
   }
  }
 }
