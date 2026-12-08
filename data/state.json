@@ -125,23 +125,6 @@
    },
    "headline": "Wallace has been diagnosed with a torn labrum in his left shoulder and will require surgery, Shams Charania of ESPN reports."
   },
-  "3032979": {
-   "player_id": 3032979,
-   "name": "Dennis Schroder",
-   "pro_team_id": 30,
-   "positions": [
-    "PG"
-   ],
-   "value": 19.84,
-   "info": {
-    "since": "2026-11-24",
-    "min_date": "2026-12-08",
-    "max_date": "2027-01-05",
-    "text": "Schroder remains out indefinitely with a hamstring strain.",
-    "kind": "indefinite"
-   },
-   "headline": "Schroder (hamstring) is out for Wednesday's game against the Bulls."
-  },
   "5061575": {
    "player_id": 5061575,
    "name": "Kon Knueppel",
@@ -159,23 +142,6 @@
     "kind": "weeks"
    },
    "headline": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks."
-  },
-  "3975": {
-   "player_id": 3975,
-   "name": "Stephen Curry",
-   "pro_team_id": 9,
-   "positions": [
-    "PG"
-   ],
-   "value": 43.78,
-   "info": {
-    "since": "2026-11-28",
-    "min_date": "2026-12-04",
-    "max_date": "2026-12-04",
-    "text": "Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports Curry has already missed each of Golden State's last six contests after suffering an oblique abdominal tear Nov.",
-    "kind": "weeks"
-   },
-   "headline": "Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports"
   },
   "3907497": {
    "player_id": 3907497,
@@ -275,13 +241,13 @@
    ],
    "value": 21.94,
    "info": {
-    "since": "2026-11-17",
-    "min_date": "2026-12-01",
-    "max_date": "2026-12-29",
-    "text": "Lively remains out indefinitely due to 2025 foot surgery.",
-    "kind": "indefinite"
+    "since": "2026-12-07",
+    "min_date": "2026-12-21",
+    "max_date": "2026-12-21",
+    "text": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
+    "kind": "weeks"
    },
-   "headline": "Lively (foot) is out for Wednesday's game against the Warriors."
+   "headline": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks."
   },
   "5279130": {
    "player_id": 5279130,
@@ -377,7 +343,7 @@
    "positions": [
     "C"
    ],
-   "value": 25.15,
+   "value": 26.85,
    "info": {
     "since": "2026-11-30",
     "min_date": "2027-01-11",
@@ -386,23 +352,6 @@
     "kind": "weeks"
    },
    "headline": "The Bucks announced Monday that Turner sustained a sprained right MCL during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks, Marc J. Spears of ESPN.com reports."
-  },
-  "5214640": {
-   "player_id": 5214640,
-   "name": "Kasparas Jakucionis",
-   "pro_team_id": 15,
-   "positions": [
-    "PG"
-   ],
-   "value": 18.08,
-   "info": {
-    "since": "2026-11-29",
-    "min_date": "2026-12-03",
-    "max_date": "2026-12-03",
-    "text": "Jakucionis is set to return from a two-game absence due to an ankle injury.",
-    "kind": "weeks"
-   },
-   "headline": "Jakucionis (ankle) isn't listed on the injury report for Monday's game against the Spurs."
   },
   "3064440": {
    "player_id": 3064440,
@@ -422,24 +371,6 @@
    },
    "headline": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
   },
-  "4396993": {
-   "player_id": 4396993,
-   "name": "Tyrese Haliburton",
-   "pro_team_id": 11,
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "value": 39.61,
-   "info": {
-    "since": "2026-12-02",
-    "min_date": "2027-01-03",
-    "max_date": "2027-01-03",
-    "text": "As expected, Haliburton will sit out the second leg of this back-to-back set after posting 12 points, six assists and two rebounds across 16 minutes in his return from a 16-game absence due to a left hamstring injury Tuesday.",
-    "kind": "weeks"
-   },
-   "headline": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks."
-  },
   "4592829": {
    "player_id": 4592829,
    "name": "Quenton Jackson",
@@ -448,15 +379,51 @@
     "PG",
     "SG"
    ],
-   "value": 22.52,
+   "value": 23.22,
    "info": {
     "since": "2026-12-04",
     "min_date": "2027-02-12",
     "max_date": "2027-02-26",
-    "text": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+    "text": "Jackson (foot) is expected to miss 10 to 12 weeks, per Dustin Dopirak of The Indianapolis Star.",
     "kind": "weeks"
    },
-   "headline": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
+   "headline": "Jackson (foot) is expected to miss 10 to 12 weeks, per Dustin Dopirak of The Indianapolis Star."
+  },
+  "4397020": {
+   "player_id": 4397020,
+   "name": "Luguentz Dort",
+   "pro_team_id": 1,
+   "positions": [
+    "SF",
+    "SG"
+   ],
+   "value": 18.2,
+   "info": {
+    "since": "2026-12-07",
+    "min_date": "2026-12-14",
+    "max_date": "2026-12-17",
+    "text": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+    "kind": "weeks"
+   },
+   "headline": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
+  },
+  "4871145": {
+   "player_id": 4871145,
+   "name": "Josh Giddey",
+   "pro_team_id": 4,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 34.26,
+   "info": {
+    "since": "2026-12-07",
+    "min_date": "2027-04-11",
+    "max_date": "2027-04-11",
+    "text": "Kyrie Irving, PG, Dallas Mavericks (96.3% rostered) Irving has already missed four games, probably won't play in back-to-backs, and might generally be a load management risk for the rest of the season.",
+    "kind": "season"
+   },
+   "headline": "Fantasy risers and fallers: Ride the Hyland, Sheppard wave; move on from Giddey?"
   }
  }
 }
