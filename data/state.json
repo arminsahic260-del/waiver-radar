@@ -143,24 +143,6 @@
    },
    "headline": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks."
   },
-  "3907497": {
-   "player_id": 3907497,
-   "name": "Dejounte Murray",
-   "pro_team_id": 21,
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "value": 32.63,
-   "info": {
-    "since": "2026-11-13",
-    "min_date": "2026-11-27",
-    "max_date": "2026-12-25",
-    "text": "Shams Charania of ESPN noted Friday that the star guard won't be available for New Orleans for the time being, so Murray can be considered out indefinitely while the team tries to find him another home.",
-    "kind": "indefinite"
-   },
-   "headline": "Murray (ankle) is out for Friday's game against Memphis."
-  },
   "4066336": {
    "player_id": 4066336,
    "name": "Lauri Markkanen",
@@ -171,13 +153,13 @@
    ],
    "value": 21.52,
    "info": {
-    "since": "2026-12-08",
-    "min_date": "2027-01-07",
-    "max_date": "2027-01-07",
-    "text": "Markkanen has been sidelined for nearly one month after being diagnosed with a non-displaced fracture in his right hand, but this marks a positive step in his recovery process.",
+    "since": "2026-12-10",
+    "min_date": "2027-01-09",
+    "max_date": "2027-01-09",
+    "text": "Markkanen should still be considered a long shot to play, however, but the questionable designation is undoubtedly a step in the right direction following a lengthy 15-game absence.",
     "kind": "weeks"
    },
-   "headline": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports."
+   "headline": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers."
   },
   "5095151": {
    "player_id": 5095151,
@@ -273,7 +255,7 @@
    "positions": [
     "PF"
    ],
-   "value": 21.92,
+   "value": 14.25,
    "info": {
     "since": "2026-11-23",
     "min_date": "2026-12-07",
@@ -290,7 +272,7 @@
    "positions": [
     "PF"
    ],
-   "value": 35.27,
+   "value": 22.93,
    "info": {
     "since": "2026-11-23",
     "min_date": "2026-12-21",
@@ -299,42 +281,6 @@
     "kind": "weeks"
    },
    "headline": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports."
-  },
-  "6450": {
-   "player_id": 6450,
-   "name": "Kawhi Leonard",
-   "pro_team_id": 28,
-   "positions": [
-    "PF",
-    "SF"
-   ],
-   "value": 26.03,
-   "info": {
-    "since": "2026-11-24",
-    "min_date": "2026-12-01",
-    "max_date": "2026-12-01",
-    "text": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J.",
-    "kind": "weeks"
-   },
-   "headline": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports."
-  },
-  "3917376": {
-   "player_id": 3917376,
-   "name": "Jaylen Brown",
-   "pro_team_id": 20,
-   "positions": [
-    "SF",
-    "SG"
-   ],
-   "value": 37.11,
-   "info": {
-    "since": "2026-11-27",
-    "min_date": "2026-12-01",
-    "max_date": "2026-12-01",
-    "text": "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports.",
-    "kind": "weeks"
-   },
-   "headline": "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports."
   },
   "3133628": {
    "player_id": 3133628,
@@ -379,7 +325,7 @@
     "PG",
     "SG"
    ],
-   "value": 23.59,
+   "value": 28.97,
    "info": {
     "since": "2026-12-04",
     "min_date": "2027-02-12",
@@ -397,7 +343,7 @@
     "SF",
     "SG"
    ],
-   "value": 18.2,
+   "value": 15.05,
    "info": {
     "since": "2026-12-07",
     "min_date": "2026-12-14",
@@ -406,6 +352,41 @@
     "kind": "weeks"
    },
    "headline": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
+  },
+  "6450": {
+   "player_id": 6450,
+   "name": "Kawhi Leonard",
+   "pro_team_id": 28,
+   "positions": [
+    "PF",
+    "SF"
+   ],
+   "value": 26.03,
+   "info": {
+    "since": "2026-11-24",
+    "min_date": "2026-12-01",
+    "max_date": "2026-12-01",
+    "text": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J.",
+    "kind": "weeks"
+   },
+   "headline": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports."
+  },
+  "3150844": {
+   "player_id": 3150844,
+   "name": "Moritz Wagner",
+   "pro_team_id": 17,
+   "positions": [
+    "C"
+   ],
+   "value": 10.93,
+   "info": {
+    "since": "2026-12-09",
+    "min_date": "2026-12-23",
+    "max_date": "2027-01-20",
+    "text": "Wagner can be considered out indefinitely until Brooklyn suggests otherwise.",
+    "kind": "indefinite"
+   },
+   "headline": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans."
   }
  }
 }
