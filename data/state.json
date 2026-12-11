@@ -135,31 +135,13 @@
    ],
    "value": 28.14,
    "info": {
-    "since": "2026-11-08",
-    "min_date": "2026-12-06",
-    "max_date": "2026-12-06",
-    "text": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
-    "kind": "weeks"
-   },
-   "headline": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks."
-  },
-  "4066336": {
-   "player_id": 4066336,
-   "name": "Lauri Markkanen",
-   "pro_team_id": 26,
-   "positions": [
-    "PF",
-    "SF"
-   ],
-   "value": 21.52,
-   "info": {
     "since": "2026-12-10",
-    "min_date": "2027-01-09",
-    "max_date": "2027-01-09",
-    "text": "Markkanen should still be considered a long shot to play, however, but the questionable designation is undoubtedly a step in the right direction following a lengthy 15-game absence.",
-    "kind": "weeks"
+    "min_date": "2026-12-24",
+    "max_date": "2027-01-21",
+    "text": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+    "kind": "indefinite"
    },
-   "headline": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers."
+   "headline": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports."
   },
   "5095151": {
    "player_id": 5095151,
@@ -195,24 +177,6 @@
     "kind": "weeks"
    },
    "headline": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
-  },
-  "4395625": {
-   "player_id": 4395625,
-   "name": "RJ Barrett",
-   "pro_team_id": 28,
-   "positions": [
-    "SF",
-    "SG"
-   ],
-   "value": 21.91,
-   "info": {
-    "since": "2026-11-19",
-    "min_date": "2026-12-03",
-    "max_date": "2026-12-03",
-    "text": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
-    "kind": "weeks"
-   },
-   "headline": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports."
   },
   "4683688": {
    "player_id": 4683688,
@@ -325,7 +289,7 @@
     "PG",
     "SG"
    ],
-   "value": 28.97,
+   "value": 11.97,
    "info": {
     "since": "2026-12-04",
     "min_date": "2027-02-12",
@@ -343,7 +307,7 @@
     "SF",
     "SG"
    ],
-   "value": 15.05,
+   "value": 14.35,
    "info": {
     "since": "2026-12-07",
     "min_date": "2026-12-14",
@@ -352,6 +316,23 @@
     "kind": "weeks"
    },
    "headline": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
+  },
+  "3150844": {
+   "player_id": 3150844,
+   "name": "Moritz Wagner",
+   "pro_team_id": 17,
+   "positions": [
+    "C"
+   ],
+   "value": 10.93,
+   "info": {
+    "since": "2026-12-09",
+    "min_date": "2026-12-23",
+    "max_date": "2027-01-20",
+    "text": "Wagner can be considered out indefinitely until Brooklyn suggests otherwise.",
+    "kind": "indefinite"
+   },
+   "headline": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans."
   },
   "6450": {
    "player_id": 6450,
@@ -371,22 +352,41 @@
    },
    "headline": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports."
   },
-  "3150844": {
-   "player_id": 3150844,
-   "name": "Moritz Wagner",
-   "pro_team_id": 17,
+  "4065733": {
+   "player_id": 4065733,
+   "name": "Ty Jerome",
+   "pro_team_id": 29,
    "positions": [
-    "C"
+    "PG",
+    "SG"
    ],
-   "value": 10.93,
+   "value": 32.32,
    "info": {
-    "since": "2026-12-09",
-    "min_date": "2026-12-23",
-    "max_date": "2027-01-20",
-    "text": "Wagner can be considered out indefinitely until Brooklyn suggests otherwise.",
+    "since": "2026-12-10",
+    "min_date": "2026-12-31",
+    "max_date": "2026-12-31",
+    "text": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+    "kind": "weeks"
+   },
+   "headline": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+  },
+  "4432171": {
+   "player_id": 4432171,
+   "name": "Moses Moody",
+   "pro_team_id": 9,
+   "positions": [
+    "SF",
+    "SG"
+   ],
+   "value": 17.94,
+   "info": {
+    "since": "2026-12-11",
+    "min_date": "2026-12-25",
+    "max_date": "2027-01-22",
+    "text": "It's certainly a positive step in his recovery process, although the Warriors confirmed there is still no timetable for Moody's return to game action.",
     "kind": "indefinite"
    },
-   "headline": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans."
+   "headline": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
   }
  }
 }
