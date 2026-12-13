@@ -61,7 +61,7 @@
     "PF",
     "SF"
    ],
-   "value": 43.15,
+   "value": 28.05,
    "info": {
     "since": "2026-12-04",
     "min_date": "2026-12-18",
@@ -202,7 +202,7 @@
    "positions": [
     "PG"
    ],
-   "value": 23.57,
+   "value": 15.32,
    "info": {
     "since": "2026-11-23",
     "min_date": "2027-01-18",
@@ -219,7 +219,7 @@
    "positions": [
     "PF"
    ],
-   "value": 35.27,
+   "value": 22.93,
    "info": {
     "since": "2026-11-23",
     "min_date": "2026-12-21",
@@ -236,7 +236,7 @@
    "positions": [
     "C"
    ],
-   "value": 26.85,
+   "value": 17.45,
    "info": {
     "since": "2026-11-30",
     "min_date": "2027-01-11",
@@ -246,24 +246,6 @@
    },
    "headline": "The Bucks announced Monday that Turner sustained a sprained right MCL during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks, Marc J. Spears of ESPN.com reports."
   },
-  "3064440": {
-   "player_id": 3064440,
-   "name": "Zach LaVine",
-   "pro_team_id": 23,
-   "positions": [
-    "SF",
-    "SG"
-   ],
-   "value": 32.01,
-   "info": {
-    "since": "2026-12-02",
-    "min_date": "2026-12-16",
-    "max_date": "2026-12-16",
-    "text": "He'll be reevaluated in approximately two weeks, when the Kings will provide further updates on LaVine's recovery.",
-    "kind": "weeks"
-   },
-   "headline": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
-  },
   "4592829": {
    "player_id": 4592829,
    "name": "Quenton Jackson",
@@ -272,7 +254,7 @@
     "PG",
     "SG"
    ],
-   "value": 23.93,
+   "value": 11.97,
    "info": {
     "since": "2026-12-04",
     "min_date": "2027-02-12",
@@ -290,7 +272,7 @@
     "SF",
     "SG"
    ],
-   "value": 19.38,
+   "value": 12.6,
    "info": {
     "since": "2026-12-07",
     "min_date": "2026-12-14",
@@ -307,7 +289,7 @@
    "positions": [
     "C"
    ],
-   "value": 16.82,
+   "value": 10.93,
    "info": {
     "since": "2026-12-09",
     "min_date": "2026-12-23",
@@ -353,23 +335,41 @@
    },
    "headline": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
   },
-  "6450": {
-   "player_id": 6450,
-   "name": "Kawhi Leonard",
-   "pro_team_id": 28,
+  "6440": {
+   "player_id": 6440,
+   "name": "Tobias Harris",
+   "pro_team_id": 24,
    "positions": [
     "PF",
     "SF"
    ],
-   "value": 40.04,
+   "value": 24.06,
    "info": {
-    "since": "2026-11-24",
-    "min_date": "2026-12-01",
-    "max_date": "2026-12-01",
-    "text": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J.",
+    "since": "2026-12-12",
+    "min_date": "2027-01-31",
+    "max_date": "2027-01-31",
+    "text": "Harris will make his season and Spurs' debut after missing the first 25 games of the season due to a left calf strain.",
     "kind": "weeks"
    },
-   "headline": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports."
+   "headline": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts."
+  },
+  "2595516": {
+   "player_id": 2595516,
+   "name": "Norman Powell",
+   "pro_team_id": 4,
+   "positions": [
+    "SF",
+    "SG"
+   ],
+   "value": 25.33,
+   "info": {
+    "since": "2026-12-11",
+    "min_date": "2026-12-25",
+    "max_date": "2026-12-25",
+    "text": "Powell returned from a seven-game absence due to a hamstring injury, logging 26 minutes in the process.",
+    "kind": "weeks"
+   },
+   "headline": "Powell contributed 14 points (6-13 FG, 1-4 3Pt, 1-1 FT), one rebound and two assists over 26 minutes during Thursday's 106-101 win over the Magic."
   }
  }
 }
