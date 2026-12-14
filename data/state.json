@@ -254,7 +254,7 @@
     "PG",
     "SG"
    ],
-   "value": 11.97,
+   "value": 12.12,
    "info": {
     "since": "2026-12-04",
     "min_date": "2027-02-12",
@@ -274,13 +274,13 @@
    ],
    "value": 12.6,
    "info": {
-    "since": "2026-12-07",
-    "min_date": "2026-12-14",
-    "max_date": "2026-12-17",
-    "text": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+    "since": "2026-12-14",
+    "min_date": "2026-12-21",
+    "max_date": "2026-12-24",
+    "text": "7, Atlanta stated he would be re-evaluated in seven to 10 days, so there's a good chance the team will provide a firm update on Dort's status and recovery in the very near future.",
     "kind": "weeks"
    },
-   "headline": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
+   "headline": "Dort (shoulder) is listed as questionable for Monday's game against the Suns."
   },
   "3150844": {
    "player_id": 3150844,
@@ -307,7 +307,7 @@
     "PG",
     "SG"
    ],
-   "value": 32.32,
+   "value": 24.62,
    "info": {
     "since": "2026-12-10",
     "min_date": "2026-12-31",
@@ -335,24 +335,6 @@
    },
    "headline": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
   },
-  "6440": {
-   "player_id": 6440,
-   "name": "Tobias Harris",
-   "pro_team_id": 24,
-   "positions": [
-    "PF",
-    "SF"
-   ],
-   "value": 24.06,
-   "info": {
-    "since": "2026-12-12",
-    "min_date": "2027-01-31",
-    "max_date": "2027-01-31",
-    "text": "Harris will make his season and Spurs' debut after missing the first 25 games of the season due to a left calf strain.",
-    "kind": "weeks"
-   },
-   "headline": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts."
-  },
   "2595516": {
    "player_id": 2595516,
    "name": "Norman Powell",
@@ -370,6 +352,41 @@
     "kind": "weeks"
    },
    "headline": "Powell contributed 14 points (6-13 FG, 1-4 3Pt, 1-1 FT), one rebound and two assists over 26 minutes during Thursday's 106-101 win over the Magic."
+  },
+  "4222252": {
+   "player_id": 4222252,
+   "name": "Isaiah Hartenstein",
+   "pro_team_id": 25,
+   "positions": [
+    "C"
+   ],
+   "value": 28.58,
+   "info": {
+    "since": "2026-12-13",
+    "min_date": "2026-12-29",
+    "max_date": "2026-12-29",
+    "text": "Aday Mara and Jaylin Williams, who's returning from an eight-game absence versus Toronto, should both see a major bump in minutes.",
+    "kind": "weeks"
+   },
+   "headline": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors."
+  },
+  "4566434": {
+   "player_id": 4566434,
+   "name": "Franz Wagner",
+   "pro_team_id": 19,
+   "positions": [
+    "PF",
+    "SF"
+   ],
+   "value": 43.15,
+   "info": {
+    "since": "2026-12-13",
+    "min_date": "2026-12-20",
+    "max_date": "2026-12-23",
+    "text": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
+    "kind": "weeks"
+   },
+   "headline": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
   }
  }
 }
