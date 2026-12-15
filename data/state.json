@@ -35,24 +35,6 @@
    },
    "headline": "Simmons suffered a season-ending right Achilles tear during practice Sunday, Shams Charania of ESPN reports."
   },
-  "4277961": {
-   "player_id": 4277961,
-   "name": "Jaren Jackson Jr.",
-   "pro_team_id": 26,
-   "positions": [
-    "C",
-    "PF"
-   ],
-   "value": 29.19,
-   "info": {
-    "since": "2026-10-27",
-    "min_date": "2026-12-08",
-    "max_date": "2026-12-22",
-    "text": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-    "kind": "weeks"
-   },
-   "headline": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN."
-  },
   "4432573": {
    "player_id": 4432573,
    "name": "Paolo Banchero",
@@ -61,7 +43,7 @@
     "PF",
     "SF"
    ],
-   "value": 28.05,
+   "value": 43.15,
    "info": {
     "since": "2026-12-04",
     "min_date": "2026-12-18",
@@ -236,7 +218,7 @@
    "positions": [
     "C"
    ],
-   "value": 17.45,
+   "value": 26.85,
    "info": {
     "since": "2026-11-30",
     "min_date": "2027-01-11",
@@ -254,7 +236,7 @@
     "PG",
     "SG"
    ],
-   "value": 12.12,
+   "value": 24.23,
    "info": {
     "since": "2026-12-04",
     "min_date": "2027-02-12",
@@ -264,24 +246,6 @@
    },
    "headline": "Jackson (foot) is expected to miss 10 to 12 weeks, per Dustin Dopirak of The Indianapolis Star."
   },
-  "4397020": {
-   "player_id": 4397020,
-   "name": "Luguentz Dort",
-   "pro_team_id": 1,
-   "positions": [
-    "SF",
-    "SG"
-   ],
-   "value": 12.6,
-   "info": {
-    "since": "2026-12-14",
-    "min_date": "2026-12-21",
-    "max_date": "2026-12-24",
-    "text": "7, Atlanta stated he would be re-evaluated in seven to 10 days, so there's a good chance the team will provide a firm update on Dort's status and recovery in the very near future.",
-    "kind": "weeks"
-   },
-   "headline": "Dort (shoulder) is listed as questionable for Monday's game against the Suns."
-  },
   "3150844": {
    "player_id": 3150844,
    "name": "Moritz Wagner",
@@ -289,7 +253,7 @@
    "positions": [
     "C"
    ],
-   "value": 10.93,
+   "value": 16.82,
    "info": {
     "since": "2026-12-09",
     "min_date": "2026-12-23",
@@ -307,7 +271,7 @@
     "PG",
     "SG"
    ],
-   "value": 24.62,
+   "value": 37.88,
    "info": {
     "since": "2026-12-10",
     "min_date": "2026-12-31",
@@ -335,41 +299,6 @@
    },
    "headline": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
   },
-  "2595516": {
-   "player_id": 2595516,
-   "name": "Norman Powell",
-   "pro_team_id": 4,
-   "positions": [
-    "SF",
-    "SG"
-   ],
-   "value": 25.33,
-   "info": {
-    "since": "2026-12-11",
-    "min_date": "2026-12-25",
-    "max_date": "2026-12-25",
-    "text": "Powell returned from a seven-game absence due to a hamstring injury, logging 26 minutes in the process.",
-    "kind": "weeks"
-   },
-   "headline": "Powell contributed 14 points (6-13 FG, 1-4 3Pt, 1-1 FT), one rebound and two assists over 26 minutes during Thursday's 106-101 win over the Magic."
-  },
-  "4222252": {
-   "player_id": 4222252,
-   "name": "Isaiah Hartenstein",
-   "pro_team_id": 25,
-   "positions": [
-    "C"
-   ],
-   "value": 28.58,
-   "info": {
-    "since": "2026-12-13",
-    "min_date": "2026-12-29",
-    "max_date": "2026-12-29",
-    "text": "Aday Mara and Jaylin Williams, who's returning from an eight-game absence versus Toronto, should both see a major bump in minutes.",
-    "kind": "weeks"
-   },
-   "headline": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors."
-  },
   "4566434": {
    "player_id": 4566434,
    "name": "Franz Wagner",
@@ -378,15 +307,68 @@
     "PF",
     "SF"
    ],
-   "value": 43.15,
+   "value": 39.24,
    "info": {
     "since": "2026-12-13",
     "min_date": "2026-12-20",
     "max_date": "2026-12-23",
-    "text": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
+    "text": "Wagner (ankle) will be re-evaluated in 7-10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
     "kind": "weeks"
    },
-   "headline": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+   "headline": "Wagner (ankle) will be re-evaluated in 7-10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+  },
+  "2991230": {
+   "player_id": 2991230,
+   "name": "Fred VanVleet",
+   "pro_team_id": 10,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 30.14,
+   "info": {
+    "since": "2026-12-09",
+    "min_date": "2026-12-11",
+    "max_date": "2026-12-11",
+    "text": "Returning from a one-game absence for rest purposes, VanVleet compensated for his poor shooting with excellent ball security.",
+    "kind": "weeks"
+   },
+   "headline": "VanVleet ended with nine points (2-8 FG, 1-6 3Pt, 4-5 FT), two rebounds, eight assists and two steals across 24 minutes during Sunday's 121-110 victory over the Suns."
+  },
+  "4395625": {
+   "player_id": 4395625,
+   "name": "RJ Barrett",
+   "pro_team_id": 28,
+   "positions": [
+    "SF",
+    "SG"
+   ],
+   "value": 29.53,
+   "info": {
+    "since": "2026-12-11",
+    "min_date": "2026-12-27",
+    "max_date": "2026-12-27",
+    "text": "Barrett returned from an eight-game absence due to a hamstring injury and immediately reclaimed his starting spot.",
+    "kind": "weeks"
+   },
+   "headline": "Barrett had 17 points (7-13 FG, 2-5 3Pt, 1-4 FT), three rebounds and three assists over 23 minutes during Thursday's 130-119 victory over the Bucks."
+  },
+  "4701230": {
+   "player_id": 4701230,
+   "name": "Jalen Johnson",
+   "pro_team_id": 1,
+   "positions": [
+    "PF"
+   ],
+   "value": 30.53,
+   "info": {
+    "since": "2026-12-14",
+    "min_date": "2026-12-24",
+    "max_date": "2026-12-28",
+    "text": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
+    "kind": "weeks"
+   },
+   "headline": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
   }
  }
 }
