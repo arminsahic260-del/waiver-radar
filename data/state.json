@@ -43,7 +43,7 @@
     "PF",
     "SF"
    ],
-   "value": 28.05,
+   "value": 43.15,
    "info": {
     "since": "2026-12-15",
     "min_date": "2026-12-29",
@@ -132,15 +132,15 @@
    "positions": [
     "SF"
    ],
-   "value": 21.79,
+   "value": 33.52,
    "info": {
-    "since": "2026-11-12",
-    "min_date": "2026-12-10",
-    "max_date": "2026-12-24",
-    "text": "Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, Shams Charania of ESPN reports.",
+    "since": "2026-12-16",
+    "min_date": "2026-12-30",
+    "max_date": "2026-12-30",
+    "text": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
     "kind": "weeks"
    },
-   "headline": "Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, Shams Charania of ESPN reports."
+   "headline": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports."
   },
   "2490149": {
    "player_id": 2490149,
@@ -150,7 +150,7 @@
     "PG",
     "SG"
    ],
-   "value": 19.09,
+   "value": 29.37,
    "info": {
     "since": "2026-12-15",
     "min_date": "2026-12-25",
@@ -218,7 +218,7 @@
    "positions": [
     "C"
    ],
-   "value": 17.45,
+   "value": 26.85,
    "info": {
     "since": "2026-11-30",
     "min_date": "2027-01-11",
@@ -236,7 +236,7 @@
     "PG",
     "SG"
    ],
-   "value": 12.12,
+   "value": 24.23,
    "info": {
     "since": "2026-12-04",
     "min_date": "2027-02-12",
@@ -253,7 +253,7 @@
    "positions": [
     "C"
    ],
-   "value": 10.93,
+   "value": 16.82,
    "info": {
     "since": "2026-12-09",
     "min_date": "2026-12-23",
@@ -271,7 +271,7 @@
     "PG",
     "SG"
    ],
-   "value": 24.62,
+   "value": 37.88,
    "info": {
     "since": "2026-12-10",
     "min_date": "2026-12-31",
@@ -324,7 +324,7 @@
    "positions": [
     "PF"
    ],
-   "value": 30.53,
+   "value": 28.26,
    "info": {
     "since": "2026-12-14",
     "min_date": "2026-12-24",
@@ -351,6 +351,164 @@
     "kind": "weeks"
    },
    "headline": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
+  },
+  "6440": {
+   "player_id": 6440,
+   "name": "Tobias Harris",
+   "pro_team_id": 24,
+   "positions": [
+    "PF",
+    "SF"
+   ],
+   "value": 22.81,
+   "info": {
+    "since": "2026-12-12",
+    "min_date": "2027-01-31",
+    "max_date": "2027-01-31",
+    "text": "Harris will make his season and Spurs' debut after missing the first 25 games of the season due to a left calf strain.",
+    "kind": "weeks"
+   },
+   "headline": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts."
+  },
+  "3134907": {
+   "player_id": 3134907,
+   "name": "Kyle Kuzma",
+   "pro_team_id": 15,
+   "positions": [
+    "PF",
+    "SF"
+   ],
+   "value": 19.38,
+   "info": {
+    "since": "2026-12-15",
+    "min_date": "2026-12-17",
+    "max_date": "2026-12-17",
+    "text": "Kuzma is expected to return Wednesday from a one-game absence.",
+    "kind": "weeks"
+   },
+   "headline": "Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets."
+  },
+  "4066354": {
+   "player_id": 4066354,
+   "name": "Payton Pritchard",
+   "pro_team_id": 2,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 27.31,
+   "info": {
+    "since": "2026-12-16",
+    "min_date": "2026-12-20",
+    "max_date": "2026-12-20",
+    "text": "Derrick White (rest) is sitting out Wednesday's matchup, opening the door for Pritchard to start in his return from a two-game absence due to personal reasons.",
+    "kind": "weeks"
+   },
+   "headline": "Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports."
+  },
+  "4066436": {
+   "player_id": 4066436,
+   "name": "De'Anthony Melton",
+   "pro_team_id": 9,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 27.76,
+   "info": {
+    "since": "2026-12-13",
+    "min_date": "2026-12-15",
+    "max_date": "2026-12-15",
+    "text": "Melton was upgraded to probable earlier Sunday, so it's no surprise he's ready to return from a one-game absence due to lower-back tightness for the road tilt in Cleveland.",
+    "kind": "weeks"
+   },
+   "headline": "Melton (back) is available for Saturday's game against the Cavaliers."
+  },
+  "4222252": {
+   "player_id": 4222252,
+   "name": "Isaiah Hartenstein",
+   "pro_team_id": 25,
+   "positions": [
+    "C"
+   ],
+   "value": 29.98,
+   "info": {
+    "since": "2026-12-13",
+    "min_date": "2026-12-29",
+    "max_date": "2026-12-29",
+    "text": "Aday Mara and Jaylin Williams, who's returning from an eight-game absence versus Toronto, should both see a major bump in minutes.",
+    "kind": "weeks"
+   },
+   "headline": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors."
+  },
+  "4278078": {
+   "player_id": 4278078,
+   "name": "P.J. Washington",
+   "pro_team_id": 6,
+   "positions": [
+    "PF",
+    "SF"
+   ],
+   "value": 28.48,
+   "info": {
+    "since": "2026-12-16",
+    "min_date": "2026-12-23",
+    "max_date": "2026-12-23",
+    "text": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
+    "kind": "weeks"
+   },
+   "headline": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
+  },
+  "4432847": {
+   "player_id": 4432847,
+   "name": "Terrence Shannon Jr.",
+   "pro_team_id": 16,
+   "positions": [
+    "SG"
+   ],
+   "value": 15.93,
+   "info": {
+    "since": "2026-12-15",
+    "min_date": "2026-12-19",
+    "max_date": "2026-12-19",
+    "text": "Shannon has sat out the past two games due to a bruised left wrist, but perhaps he'll be able to get back out there for Wednesday's game.",
+    "kind": "weeks"
+   },
+   "headline": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers."
+  },
+  "5214640": {
+   "player_id": 5214640,
+   "name": "Kasparas Jakucionis",
+   "pro_team_id": 15,
+   "positions": [
+    "PG"
+   ],
+   "value": 17.71,
+   "info": {
+    "since": "2026-12-08",
+    "min_date": "2026-12-16",
+    "max_date": "2026-12-16",
+    "text": "Jakucionis returned from a four-game absence but saw limited action in the blowout.",
+    "kind": "weeks"
+   },
+   "headline": "Jakucionis notched nine points (1-4 FG, 1-2 3Pt, 6-6 FT) and one rebound over four minutes during Sunday's 136-109 loss to the Jazz."
+  },
+  "5279133": {
+   "player_id": 5279133,
+   "name": "Joan Beringer",
+   "pro_team_id": 16,
+   "positions": [
+    "C"
+   ],
+   "value": 14.09,
+   "info": {
+    "since": "2026-12-16",
+    "min_date": "2026-12-23",
+    "max_date": "2026-12-26",
+    "text": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+    "kind": "weeks"
+   },
+   "headline": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
   }
  }
 }
