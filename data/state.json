@@ -43,7 +43,7 @@
     "PF",
     "SF"
    ],
-   "value": 28.04,
+   "value": 43.14,
    "info": {
     "since": "2026-12-15",
     "min_date": "2026-12-29",
@@ -132,7 +132,7 @@
    "positions": [
     "SF"
    ],
-   "value": 22.38,
+   "value": 34.42,
    "info": {
     "since": "2026-12-16",
     "min_date": "2026-12-30",
@@ -150,7 +150,7 @@
     "PG",
     "SG"
    ],
-   "value": 19.08,
+   "value": 29.35,
    "info": {
     "since": "2026-12-15",
     "min_date": "2026-12-25",
@@ -194,23 +194,6 @@
    },
    "headline": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
   },
-  "5041935": {
-   "player_id": 5041935,
-   "name": "Cameron Boozer",
-   "pro_team_id": 29,
-   "positions": [
-    "PF"
-   ],
-   "value": 22.93,
-   "info": {
-    "since": "2026-11-23",
-    "min_date": "2026-12-21",
-    "max_date": "2026-12-21",
-    "text": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
-    "kind": "weeks"
-   },
-   "headline": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports."
-  },
   "3133628": {
    "player_id": 3133628,
    "name": "Myles Turner",
@@ -236,7 +219,7 @@
     "PG",
     "SG"
    ],
-   "value": 4.47,
+   "value": 22.33,
    "info": {
     "since": "2026-12-04",
     "min_date": "2027-02-12",
@@ -246,23 +229,6 @@
    },
    "headline": "Jackson (foot) is expected to miss 10 to 12 weeks, per Dustin Dopirak of The Indianapolis Star."
   },
-  "3150844": {
-   "player_id": 3150844,
-   "name": "Moritz Wagner",
-   "pro_team_id": 17,
-   "positions": [
-    "C"
-   ],
-   "value": 10.93,
-   "info": {
-    "since": "2026-12-17",
-    "min_date": "2027-01-07",
-    "max_date": "2027-01-07",
-    "text": "The Nets have held Wagner out for roughly three weeks to manage his surgically repaired left knee, but it looks like Brooklyn is ready to welcome the veteran big man back into the fray.",
-    "kind": "weeks"
-   },
-   "headline": "Wagner (left knee injury management) is probable for Friday's game against the Magic."
-  },
   "4065733": {
    "player_id": 4065733,
    "name": "Ty Jerome",
@@ -271,7 +237,7 @@
     "PG",
     "SG"
    ],
-   "value": 24.63,
+   "value": 37.89,
    "info": {
     "since": "2026-12-10",
     "min_date": "2026-12-31",
@@ -307,7 +273,7 @@
     "PF",
     "SF"
    ],
-   "value": 40.48,
+   "value": 42.9,
    "info": {
     "since": "2026-12-13",
     "min_date": "2026-12-20",
@@ -324,7 +290,7 @@
    "positions": [
     "PF"
    ],
-   "value": 28.26,
+   "value": 41.87,
    "info": {
     "since": "2026-12-14",
     "min_date": "2026-12-24",
@@ -342,7 +308,7 @@
     "PG",
     "SG"
    ],
-   "value": 24.14,
+   "value": 30.95,
    "info": {
     "since": "2026-12-15",
     "min_date": "2026-12-22",
@@ -352,42 +318,6 @@
    },
    "headline": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
   },
-  "3134907": {
-   "player_id": 3134907,
-   "name": "Kyle Kuzma",
-   "pro_team_id": 15,
-   "positions": [
-    "PF",
-    "SF"
-   ],
-   "value": 15.18,
-   "info": {
-    "since": "2026-12-15",
-    "min_date": "2026-12-17",
-    "max_date": "2026-12-17",
-    "text": "Kuzma is expected to return Wednesday from a one-game absence.",
-    "kind": "weeks"
-   },
-   "headline": "Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets."
-  },
-  "4066354": {
-   "player_id": 4066354,
-   "name": "Payton Pritchard",
-   "pro_team_id": 2,
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "value": 17.75,
-   "info": {
-    "since": "2026-12-16",
-    "min_date": "2026-12-20",
-    "max_date": "2026-12-20",
-    "text": "Derrick White (rest) is sitting out Wednesday's matchup, opening the door for Pritchard to start in his return from a two-game absence due to personal reasons.",
-    "kind": "weeks"
-   },
-   "headline": "Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports."
-  },
   "4278078": {
    "player_id": 4278078,
    "name": "P.J. Washington",
@@ -396,7 +326,7 @@
     "PF",
     "SF"
    ],
-   "value": 29.35,
+   "value": 26.85,
    "info": {
     "since": "2026-12-16",
     "min_date": "2026-12-23",
@@ -406,23 +336,6 @@
    },
    "headline": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
   },
-  "4432847": {
-   "player_id": 4432847,
-   "name": "Terrence Shannon Jr.",
-   "pro_team_id": 16,
-   "positions": [
-    "SG"
-   ],
-   "value": 12.78,
-   "info": {
-    "since": "2026-12-15",
-    "min_date": "2026-12-19",
-    "max_date": "2026-12-19",
-    "text": "Shannon has sat out the past two games due to a bruised left wrist, but perhaps he'll be able to get back out there for Wednesday's game.",
-    "kind": "weeks"
-   },
-   "headline": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers."
-  },
   "5279133": {
    "player_id": 5279133,
    "name": "Joan Beringer",
@@ -430,7 +343,7 @@
    "positions": [
     "C"
    ],
-   "value": 8.99,
+   "value": 9.58,
    "info": {
     "since": "2026-12-16",
     "min_date": "2026-12-23",
@@ -448,7 +361,7 @@
     "PG",
     "SG"
    ],
-   "value": 21.49,
+   "value": 19.56,
    "info": {
     "since": "2026-12-14",
     "min_date": "2026-12-20",
@@ -457,24 +370,6 @@
     "kind": "weeks"
    },
    "headline": "Caruso finished Sunday's 116-110 victory over Toronto with 11 points (2-8 FG, 1-6 3Pt, 6-8 FT), seven rebounds, four assists and one steal over 30 minutes."
-  },
-  "4278562": {
-   "player_id": 4278562,
-   "name": "Paul Reed",
-   "pro_team_id": 8,
-   "positions": [
-    "C",
-    "PF"
-   ],
-   "value": 17.07,
-   "info": {
-    "since": "2026-12-17",
-    "min_date": "2026-12-25",
-    "max_date": "2026-12-25",
-    "text": "With Reed carrying a doubtful tag after missing Detroit's last four games, the Pistons may again need to cover center minutes without him.",
-    "kind": "weeks"
-   },
-   "headline": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic."
   },
   "4594327": {
    "player_id": 4594327,
@@ -486,13 +381,171 @@
    ],
    "value": 13.94,
    "info": {
-    "since": "2026-12-16",
-    "min_date": "2026-12-18",
-    "max_date": "2026-12-18",
-    "text": "Murray is back from a one-game absence Wednesday.",
+    "since": "2026-12-19",
+    "min_date": "2026-12-27",
+    "max_date": "2026-12-27",
+    "text": "Murray will sit out for the third time in four games as he continues to deal with a left ankle injury.",
     "kind": "weeks"
    },
-   "headline": "Murray (ankle) is available for Wednesday's game against the Thunder."
+   "headline": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
+  },
+  "3213": {
+   "player_id": 3213,
+   "name": "Al Horford",
+   "pro_team_id": 9,
+   "positions": [
+    "C",
+    "PF"
+   ],
+   "value": 18.02,
+   "info": {
+    "since": "2026-12-15",
+    "min_date": "2026-12-19",
+    "max_date": "2026-12-19",
+    "text": "Draymond Green (neck/shoulder) returned from a two-game absence Monday, resulting in Horford logging just five minutes.",
+    "kind": "weeks"
+   },
+   "headline": "Horford finished with no counting stats in five minutes during Monday's 135-129 loss to the Grizzlies."
+  },
+  "6442": {
+   "player_id": 6442,
+   "name": "Kyrie Irving",
+   "pro_team_id": 6,
+   "positions": [
+    "PG"
+   ],
+   "value": 28.01,
+   "info": {
+    "since": "2026-12-17",
+    "min_date": "2026-12-19",
+    "max_date": "2026-12-19",
+    "text": "Irving returned from a one-game absence due to a fractured left thumb but was forced to exit Wednesday's contest with left knee soreness.",
+    "kind": "weeks"
+   },
+   "headline": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, though he exited the game with left knee soreness and didn't return, per Mike Curtis of The Dallas Morning News."
+  },
+  "3059318": {
+   "player_id": 3059318,
+   "name": "Joel Embiid",
+   "pro_team_id": 20,
+   "positions": [
+    "C"
+   ],
+   "value": 41.34,
+   "info": {
+    "since": "2026-12-20",
+    "min_date": "2026-12-27",
+    "max_date": "2026-12-27",
+    "text": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
+    "kind": "weeks"
+   },
+   "headline": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
+  },
+  "4348700": {
+   "player_id": 4348700,
+   "name": "Goga Bitadze",
+   "pro_team_id": 19,
+   "positions": [
+    "C"
+   ],
+   "value": 19.33,
+   "info": {
+    "since": "2026-12-20",
+    "min_date": "2027-04-11",
+    "max_date": "2027-04-11",
+    "text": "However, now that he is done for the remainder of the season, Nikola Vucevic and Tristan da Silva should be more involved, at least until Wagner and Banchero are cleared to get back on the floor.",
+    "kind": "season"
+   },
+   "headline": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
+  },
+  "4395725": {
+   "player_id": 4395725,
+   "name": "Tyler Herro",
+   "pro_team_id": 15,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 26.65,
+   "info": {
+    "since": "2026-12-22",
+    "min_date": "2026-12-28",
+    "max_date": "2026-12-28",
+    "text": "Herro has a chance to return from a three-game absence due to back spasms.",
+    "kind": "weeks"
+   },
+   "headline": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves."
+  },
+  "4396993": {
+   "player_id": 4396993,
+   "name": "Tyrese Haliburton",
+   "pro_team_id": 11,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 38.99,
+   "info": {
+    "since": "2026-12-19",
+    "min_date": "2027-01-09",
+    "max_date": "2027-01-09",
+    "text": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
+    "kind": "weeks"
+   },
+   "headline": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
+  },
+  "4397183": {
+   "player_id": 4397183,
+   "name": "Aaron Wiggins",
+   "pro_team_id": 1,
+   "positions": [
+    "SF",
+    "SG"
+   ],
+   "value": 14.96,
+   "info": {
+    "since": "2026-12-19",
+    "min_date": "2026-12-29",
+    "max_date": "2027-01-02",
+    "text": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
+    "kind": "weeks"
+   },
+   "headline": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
+  },
+  "4433621": {
+   "player_id": 4433621,
+   "name": "Jalen Duren",
+   "pro_team_id": 8,
+   "positions": [
+    "C"
+   ],
+   "value": 28.88,
+   "info": {
+    "since": "2026-12-17",
+    "min_date": "2027-02-01",
+    "max_date": "2027-02-01",
+    "text": "Duren returned from a 23-game absence due to a hamstring strain and an ankle sprain Wednesday.",
+    "kind": "weeks"
+   },
+   "headline": "Duren (hamstring/ankle) had 11 points (3-8 FG, 2-2 3Pt, 3-4 FT), six rebounds, three assists and one block over 17 minutes during Wednesday's 120-108 loss to the Suns."
+  },
+  "4900671": {
+   "player_id": 4900671,
+   "name": "Ajay Mitchell",
+   "pro_team_id": 25,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 29.45,
+   "info": {
+    "since": "2026-12-19",
+    "min_date": "2027-04-11",
+    "max_date": "2027-04-11",
+    "text": "The Thunder announced Saturday that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
+    "kind": "season"
+   },
+   "headline": "The Thunder announced Saturday that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
   }
  }
 }
