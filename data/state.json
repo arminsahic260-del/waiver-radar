@@ -1,23 +1,5 @@
 {
  "out": {
-  "3102531": {
-   "player_id": 3102531,
-   "name": "Kristaps Porzingis",
-   "pro_team_id": 9,
-   "positions": [
-    "C",
-    "PF"
-   ],
-   "value": 29.56,
-   "info": {
-    "since": "2026-11-04",
-    "min_date": "2026-11-18",
-    "max_date": "2026-12-16",
-    "text": "With Porzingis reportedly leaning toward retirement and no timetable for his return, he remains an extremely risky fantasy investment, with little reason to expect meaningful production this season.",
-    "kind": "indefinite"
-   },
-   "headline": "The Warriors have stopped issuing salary payments to Porzingis (illness), who remains away from the team and is considering retirement, Anthony Slater and Shams Charania of ESPN reported Wednesday."
-  },
   "3907387": {
    "player_id": 3907387,
    "name": "Ben Simmons",
@@ -124,23 +106,6 @@
     "kind": "indefinite"
    },
    "headline": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports."
-  },
-  "5095151": {
-   "player_id": 5095151,
-   "name": "Caleb Wilson",
-   "pro_team_id": 4,
-   "positions": [
-    "SF"
-   ],
-   "value": 34.42,
-   "info": {
-    "since": "2026-12-16",
-    "min_date": "2026-12-30",
-    "max_date": "2026-12-30",
-    "text": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
-    "kind": "weeks"
-   },
-   "headline": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports."
   },
   "2490149": {
    "player_id": 2490149,
@@ -310,13 +275,13 @@
    ],
    "value": 30.95,
    "info": {
-    "since": "2026-12-15",
-    "min_date": "2026-12-22",
-    "max_date": "2026-12-29",
-    "text": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+    "since": "2026-12-26",
+    "min_date": "2027-01-02",
+    "max_date": "2027-01-02",
+    "text": "Peterson (adductor) will be re-evaluated in one week.",
     "kind": "weeks"
    },
-   "headline": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
+   "headline": "Peterson (adductor) will be re-evaluated in one week."
   },
   "4278078": {
    "player_id": 4278078,
@@ -345,13 +310,13 @@
    ],
    "value": 9.58,
    "info": {
-    "since": "2026-12-16",
-    "min_date": "2026-12-23",
-    "max_date": "2026-12-26",
-    "text": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+    "since": "2026-12-24",
+    "min_date": "2026-12-31",
+    "max_date": "2027-01-03",
+    "text": "16 that the young big man would be re-evaluated in 7-10 days, so an update on his health is likely to come ahead of his next opportunity to suit up Sunday at Golden State.",
     "kind": "weeks"
    },
-   "headline": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
+   "headline": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
   },
   "2991350": {
    "player_id": 2991350,
@@ -379,7 +344,7 @@
     "PF",
     "SF"
    ],
-   "value": 13.94,
+   "value": 23.6,
    "info": {
     "since": "2026-12-19",
     "min_date": "2026-12-27",
@@ -389,41 +354,6 @@
    },
    "headline": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
   },
-  "3213": {
-   "player_id": 3213,
-   "name": "Al Horford",
-   "pro_team_id": 9,
-   "positions": [
-    "C",
-    "PF"
-   ],
-   "value": 18.02,
-   "info": {
-    "since": "2026-12-15",
-    "min_date": "2026-12-19",
-    "max_date": "2026-12-19",
-    "text": "Draymond Green (neck/shoulder) returned from a two-game absence Monday, resulting in Horford logging just five minutes.",
-    "kind": "weeks"
-   },
-   "headline": "Horford finished with no counting stats in five minutes during Monday's 135-129 loss to the Grizzlies."
-  },
-  "6442": {
-   "player_id": 6442,
-   "name": "Kyrie Irving",
-   "pro_team_id": 6,
-   "positions": [
-    "PG"
-   ],
-   "value": 28.01,
-   "info": {
-    "since": "2026-12-17",
-    "min_date": "2026-12-19",
-    "max_date": "2026-12-19",
-    "text": "Irving returned from a one-game absence due to a fractured left thumb but was forced to exit Wednesday's contest with left knee soreness.",
-    "kind": "weeks"
-   },
-   "headline": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, though he exited the game with left knee soreness and didn't return, per Mike Curtis of The Dallas Morning News."
-  },
   "3059318": {
    "player_id": 3059318,
    "name": "Joel Embiid",
@@ -431,7 +361,7 @@
    "positions": [
     "C"
    ],
-   "value": 41.34,
+   "value": 39.9,
    "info": {
     "since": "2026-12-20",
     "min_date": "2026-12-27",
@@ -448,7 +378,7 @@
    "positions": [
     "C"
    ],
-   "value": 19.33,
+   "value": 17.53,
    "info": {
     "since": "2026-12-20",
     "min_date": "2027-04-11",
@@ -458,24 +388,6 @@
    },
    "headline": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
   },
-  "4395725": {
-   "player_id": 4395725,
-   "name": "Tyler Herro",
-   "pro_team_id": 15,
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "value": 26.65,
-   "info": {
-    "since": "2026-12-22",
-    "min_date": "2026-12-28",
-    "max_date": "2026-12-28",
-    "text": "Herro has a chance to return from a three-game absence due to back spasms.",
-    "kind": "weeks"
-   },
-   "headline": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves."
-  },
   "4396993": {
    "player_id": 4396993,
    "name": "Tyrese Haliburton",
@@ -484,7 +396,7 @@
     "PG",
     "SG"
    ],
-   "value": 38.99,
+   "value": 44.91,
    "info": {
     "since": "2026-12-19",
     "min_date": "2027-01-09",
@@ -502,7 +414,7 @@
     "SF",
     "SG"
    ],
-   "value": 14.96,
+   "value": 22.48,
    "info": {
     "since": "2026-12-19",
     "min_date": "2026-12-29",
@@ -537,7 +449,7 @@
     "PG",
     "SG"
    ],
-   "value": 29.45,
+   "value": 31.57,
    "info": {
     "since": "2026-12-19",
     "min_date": "2027-04-11",
@@ -546,6 +458,110 @@
     "kind": "season"
    },
    "headline": "The Thunder announced Saturday that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
+  },
+  "6442": {
+   "player_id": 6442,
+   "name": "Kyrie Irving",
+   "pro_team_id": 6,
+   "positions": [
+    "PG"
+   ],
+   "value": 38.25,
+   "info": {
+    "since": "2026-12-17",
+    "min_date": "2026-12-19",
+    "max_date": "2026-12-19",
+    "text": "Irving returned from a one-game absence due to a fractured left thumb but was forced to exit Wednesday's contest with left knee soreness.",
+    "kind": "weeks"
+   },
+   "headline": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, though he exited the game with left knee soreness and didn't return, per Mike Curtis of The Dallas Morning News."
+  },
+  "3134907": {
+   "player_id": 3134907,
+   "name": "Kyle Kuzma",
+   "pro_team_id": 15,
+   "positions": [
+    "PF",
+    "SF"
+   ],
+   "value": 24.19,
+   "info": {
+    "since": "2026-12-19",
+    "min_date": "2026-12-25",
+    "max_date": "2026-12-25",
+    "text": "Kuzma returned from a three-game absence due to a groin injury and immediately handled a substantial workload.",
+    "kind": "weeks"
+   },
+   "headline": "Kuzma had 17 points (7-13 FG, 1-2 3Pt, 2-3 FT), five rebounds, five assists and one block across 34 minutes during Friday's 119-113 loss to Phoenix."
+  },
+  "4397189": {
+   "player_id": 4397189,
+   "name": "Jalen Smith",
+   "pro_team_id": 4,
+   "positions": [
+    "C",
+    "PF"
+   ],
+   "value": 27.65,
+   "info": {
+    "since": "2026-12-27",
+    "min_date": "2027-01-03",
+    "max_date": "2027-01-03",
+    "text": "Smith (calf) will be re-evaluated in one week, K.C.",
+    "kind": "weeks"
+   },
+   "headline": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
+  },
+  "4432166": {
+   "player_id": 4432166,
+   "name": "Cade Cunningham",
+   "pro_team_id": 8,
+   "positions": [
+    "PG"
+   ],
+   "value": 48.65,
+   "info": {
+    "since": "2026-12-26",
+    "min_date": "2027-01-09",
+    "max_date": "2027-01-09",
+    "text": "Cunningham (knee) has progressed to on-court basketball activity and will be re-evaluated in two weeks.",
+    "kind": "weeks"
+   },
+   "headline": "Cunningham (knee) has progressed to on-court basketball activity and will be re-evaluated in two weeks."
+  },
+  "4432847": {
+   "player_id": 4432847,
+   "name": "Terrence Shannon Jr.",
+   "pro_team_id": 16,
+   "positions": [
+    "SG"
+   ],
+   "value": 18.64,
+   "info": {
+    "since": "2026-12-23",
+    "min_date": "2027-01-02",
+    "max_date": "2027-01-02",
+    "text": "Shannon returned from a five-game absence Monday, scoring 16 points in 24 minutes against Phoenix.",
+    "kind": "weeks"
+   },
+   "headline": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+  },
+  "4592492": {
+   "player_id": 4592492,
+   "name": "Bones Hyland",
+   "pro_team_id": 16,
+   "positions": [
+    "PG"
+   ],
+   "value": 23.85,
+   "info": {
+    "since": "2026-12-24",
+    "min_date": "2026-12-26",
+    "max_date": "2026-12-26",
+    "text": "Hyland will make his return from a one-game absence due to a sprained right ankle.",
+    "kind": "weeks"
+   },
+   "headline": "Hyland (ankle) is available for Wednesday's game against Milwaukee."
   }
  }
 }
