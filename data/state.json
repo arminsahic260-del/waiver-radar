@@ -25,7 +25,7 @@
     "PF",
     "SF"
    ],
-   "value": 43.14,
+   "value": 43.16,
    "info": {
     "since": "2026-12-15",
     "min_date": "2026-12-29",
@@ -45,13 +45,13 @@
    ],
    "value": 35.44,
    "info": {
-    "since": "2026-10-31",
-    "min_date": "2026-12-26",
-    "max_date": "2027-01-09",
-    "text": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
+    "since": "2026-12-30",
+    "min_date": "2027-02-24",
+    "max_date": "2027-03-10",
+    "text": "We're a little past the eight-week mark of Holmgren's initial 8-10-week recovery timetable for his right patellar tendon tear, but he continues to be ruled out a full day ahead of tipoff.",
     "kind": "weeks"
    },
-   "headline": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+   "headline": "Holmgren (knee) is out for Thursday's game against the Heat."
   },
   "4594268": {
    "player_id": 4594268,
@@ -220,7 +220,7 @@
    "positions": [
     "PF"
    ],
-   "value": 41.87,
+   "value": 41.85,
    "info": {
     "since": "2026-12-28",
     "min_date": "2027-01-04",
@@ -354,23 +354,6 @@
    },
    "headline": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network."
   },
-  "4433621": {
-   "player_id": 4433621,
-   "name": "Jalen Duren",
-   "pro_team_id": 8,
-   "positions": [
-    "C"
-   ],
-   "value": 28.88,
-   "info": {
-    "since": "2026-12-17",
-    "min_date": "2027-02-01",
-    "max_date": "2027-02-01",
-    "text": "Duren returned from a 23-game absence due to a hamstring strain and an ankle sprain Wednesday.",
-    "kind": "weeks"
-   },
-   "headline": "Duren (hamstring/ankle) had 11 points (3-8 FG, 2-2 3Pt, 3-4 FT), six rebounds, three assists and one block over 17 minutes during Wednesday's 120-108 loss to the Suns."
-  },
   "4900671": {
    "player_id": 4900671,
    "name": "Ajay Mitchell",
@@ -379,7 +362,7 @@
     "PG",
     "SG"
    ],
-   "value": 31.57,
+   "value": 31.64,
    "info": {
     "since": "2026-12-19",
     "min_date": "2027-04-11",
@@ -414,7 +397,7 @@
    "positions": [
     "PG"
    ],
-   "value": 48.65,
+   "value": 48.67,
    "info": {
     "since": "2026-12-26",
     "min_date": "2027-01-09",
@@ -466,7 +449,7 @@
     "C",
     "PF"
    ],
-   "value": 43.76,
+   "value": 43.9,
    "info": {
     "since": "2026-12-29",
     "min_date": "2027-11-22",
@@ -484,7 +467,7 @@
     "PG",
     "SG"
    ],
-   "value": 24.27,
+   "value": 24.28,
    "info": {
     "since": "2026-12-29",
     "min_date": "2027-01-12",
@@ -529,6 +512,59 @@
     "kind": "weeks"
    },
    "headline": "Kuminga (shoulder) is expected to miss three to four weeks, per Shams Charania of ESPN."
+  },
+  "1966": {
+   "player_id": 1966,
+   "name": "LeBron James",
+   "pro_team_id": 20,
+   "positions": [
+    "PF",
+    "SF"
+   ],
+   "value": 45.18,
+   "info": {
+    "since": "2026-12-30",
+    "min_date": "2027-01-01",
+    "max_date": "2027-01-01",
+    "text": "He returned from a one-game absence due to his lingering back issue to help the Sixers steamroll Sacramento on the road.",
+    "kind": "weeks"
+   },
+   "headline": "James compiled 16 points (6-10 FG, 3-6 3Pt, 1-5 FT), 10 rebounds, 11 assists and three steals across 23 minutes during Tuesday's 128-85 win over the Kings."
+  },
+  "2991230": {
+   "player_id": 2991230,
+   "name": "Fred VanVleet",
+   "pro_team_id": 10,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 25.95,
+   "info": {
+    "since": "2026-12-09",
+    "min_date": "2026-12-11",
+    "max_date": "2026-12-11",
+    "text": "Returning from a one-game absence for rest purposes, VanVleet compensated for his poor shooting with excellent ball security.",
+    "kind": "weeks"
+   },
+   "headline": "VanVleet ended with nine points (2-8 FG, 1-6 3Pt, 4-5 FT), two rebounds, eight assists and two steals across 24 minutes during Sunday's 121-110 victory over the Suns."
+  },
+  "3059318": {
+   "player_id": 3059318,
+   "name": "Joel Embiid",
+   "pro_team_id": 20,
+   "positions": [
+    "C"
+   ],
+   "value": 34.78,
+   "info": {
+    "since": "2026-12-30",
+    "min_date": "2027-01-05",
+    "max_date": "2027-01-05",
+    "text": "Embiid has recorded consecutive double-doubles since returning from a three-game absence due to a left ankle injury.",
+    "kind": "weeks"
+   },
+   "headline": "Embiid contributed 18 points (5-12 FG, 0-1 3Pt, 8-8 FT), 11 rebounds, one assist and one block over 28 minutes during Tuesday's 128-85 victory over the Kings."
   }
  }
 }
