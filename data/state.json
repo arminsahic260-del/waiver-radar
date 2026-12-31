@@ -195,24 +195,6 @@
    },
    "headline": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
   },
-  "4566434": {
-   "player_id": 4566434,
-   "name": "Franz Wagner",
-   "pro_team_id": 19,
-   "positions": [
-    "PF",
-    "SF"
-   ],
-   "value": 42.9,
-   "info": {
-    "since": "2026-12-13",
-    "min_date": "2026-12-20",
-    "max_date": "2026-12-23",
-    "text": "Wagner (ankle) will be re-evaluated in 7-10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
-    "kind": "weeks"
-   },
-   "headline": "Wagner (ankle) will be re-evaluated in 7-10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
-  },
   "4701230": {
    "player_id": 4701230,
    "name": "Jalen Johnson",
@@ -248,24 +230,6 @@
    },
    "headline": "Peterson (adductor) will be re-evaluated in one week."
   },
-  "4278078": {
-   "player_id": 4278078,
-   "name": "P.J. Washington",
-   "pro_team_id": 6,
-   "positions": [
-    "PF",
-    "SF"
-   ],
-   "value": 26.85,
-   "info": {
-    "since": "2026-12-16",
-    "min_date": "2026-12-23",
-    "max_date": "2026-12-23",
-    "text": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
-    "kind": "weeks"
-   },
-   "headline": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
-  },
   "5279133": {
    "player_id": 5279133,
    "name": "Joan Beringer",
@@ -293,13 +257,13 @@
    ],
    "value": 23.6,
    "info": {
-    "since": "2026-12-19",
-    "min_date": "2026-12-27",
-    "max_date": "2026-12-27",
-    "text": "Murray will sit out for the third time in four games as he continues to deal with a left ankle injury.",
+    "since": "2026-12-31",
+    "min_date": "2027-01-12",
+    "max_date": "2027-01-12",
+    "text": "Murray has been upgraded to questionable after missing the last six games due to left ankle injury management.",
     "kind": "weeks"
    },
-   "headline": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
+   "headline": "Murray (ankle) is listed as questionable for Thursday's game against the Nets."
   },
   "4348700": {
    "player_id": 4348700,
@@ -441,24 +405,6 @@
    },
    "headline": "Hyland (ankle) is available for Wednesday's game against Milwaukee."
   },
-  "6583": {
-   "player_id": 6583,
-   "name": "Anthony Davis",
-   "pro_team_id": 9,
-   "positions": [
-    "C",
-    "PF"
-   ],
-   "value": 43.9,
-   "info": {
-    "since": "2026-12-29",
-    "min_date": "2027-11-22",
-    "max_date": "2027-11-22",
-    "text": "But after missing 93 of a possible 164 games in the last two seasons, Davis has been healthy and very productive through the first third of this season.",
-    "kind": "weeks"
-   },
-   "headline": "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
-  },
   "4395651": {
    "player_id": 4395651,
    "name": "Coby White",
@@ -467,7 +413,7 @@
     "PG",
     "SG"
    ],
-   "value": 24.28,
+   "value": 29.27,
    "info": {
     "since": "2026-12-29",
     "min_date": "2027-01-12",
@@ -503,7 +449,7 @@
     "PF",
     "SF"
    ],
-   "value": 28.77,
+   "value": 25.97,
    "info": {
     "since": "2026-12-28",
     "min_date": "2027-01-18",
@@ -513,58 +459,41 @@
    },
    "headline": "Kuminga (shoulder) is expected to miss three to four weeks, per Shams Charania of ESPN."
   },
-  "1966": {
-   "player_id": 1966,
-   "name": "LeBron James",
-   "pro_team_id": 20,
+  "4278078": {
+   "player_id": 4278078,
+   "name": "P.J. Washington",
+   "pro_team_id": 6,
    "positions": [
     "PF",
     "SF"
    ],
-   "value": 45.18,
+   "value": 26.85,
    "info": {
-    "since": "2026-12-30",
-    "min_date": "2027-01-01",
-    "max_date": "2027-01-01",
-    "text": "He returned from a one-game absence due to his lingering back issue to help the Sixers steamroll Sacramento on the road.",
+    "since": "2026-12-16",
+    "min_date": "2026-12-23",
+    "max_date": "2026-12-23",
+    "text": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
     "kind": "weeks"
    },
-   "headline": "James compiled 16 points (6-10 FG, 3-6 3Pt, 1-5 FT), 10 rebounds, 11 assists and three steals across 23 minutes during Tuesday's 128-85 win over the Kings."
+   "headline": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
   },
-  "2991230": {
-   "player_id": 2991230,
-   "name": "Fred VanVleet",
-   "pro_team_id": 10,
+  "4566434": {
+   "player_id": 4566434,
+   "name": "Franz Wagner",
+   "pro_team_id": 19,
    "positions": [
-    "PG",
-    "SG"
+    "PF",
+    "SF"
    ],
-   "value": 25.95,
+   "value": 42.9,
    "info": {
-    "since": "2026-12-09",
-    "min_date": "2026-12-11",
-    "max_date": "2026-12-11",
-    "text": "Returning from a one-game absence for rest purposes, VanVleet compensated for his poor shooting with excellent ball security.",
+    "since": "2026-12-13",
+    "min_date": "2026-12-20",
+    "max_date": "2026-12-23",
+    "text": "Wagner (ankle) will be re-evaluated in 7-10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
     "kind": "weeks"
    },
-   "headline": "VanVleet ended with nine points (2-8 FG, 1-6 3Pt, 4-5 FT), two rebounds, eight assists and two steals across 24 minutes during Sunday's 121-110 victory over the Suns."
-  },
-  "3059318": {
-   "player_id": 3059318,
-   "name": "Joel Embiid",
-   "pro_team_id": 20,
-   "positions": [
-    "C"
-   ],
-   "value": 34.78,
-   "info": {
-    "since": "2026-12-30",
-    "min_date": "2027-01-05",
-    "max_date": "2027-01-05",
-    "text": "Embiid has recorded consecutive double-doubles since returning from a three-game absence due to a left ankle injury.",
-    "kind": "weeks"
-   },
-   "headline": "Embiid contributed 18 points (5-12 FG, 0-1 3Pt, 8-8 FT), 11 rebounds, one assist and one block over 28 minutes during Tuesday's 128-85 victory over the Kings."
+   "headline": "Wagner (ankle) will be re-evaluated in 7-10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
   }
  }
 }
