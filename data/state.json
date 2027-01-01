@@ -441,22 +441,23 @@
    },
    "headline": "Kuminga (shoulder) is expected to miss three to four weeks, per Shams Charania of ESPN."
   },
-  "3914044": {
-   "player_id": 3914044,
-   "name": "Landry Shamet",
-   "pro_team_id": 18,
+  "4709138": {
+   "player_id": 4709138,
+   "name": "Brandin Podziemski",
+   "pro_team_id": 9,
    "positions": [
+    "PG",
     "SG"
    ],
-   "value": 17.28,
+   "value": 32.4,
    "info": {
-    "since": "2026-12-30",
-    "min_date": "2027-01-07",
-    "max_date": "2027-01-07",
-    "text": "As expected, Shamet will suit up for a second straight outing following a four-game absence due to a right calf injury.",
+    "since": "2026-12-31",
+    "min_date": "2027-01-14",
+    "max_date": "2027-01-14",
+    "text": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
     "kind": "weeks"
    },
-   "headline": "Shamet (calf) is available for Wednesday's game at Utah."
+   "headline": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN."
   },
   "4278078": {
    "player_id": 4278078,
@@ -493,24 +494,6 @@
     "kind": "weeks"
    },
    "headline": "Wagner (ankle) will be re-evaluated in 7-10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
-  },
-  "4709138": {
-   "player_id": 4709138,
-   "name": "Brandin Podziemski",
-   "pro_team_id": 9,
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "value": 32.4,
-   "info": {
-    "since": "2026-12-31",
-    "min_date": "2027-01-14",
-    "max_date": "2027-01-14",
-    "text": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
-    "kind": "weeks"
-   },
-   "headline": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN."
   }
  }
 }
