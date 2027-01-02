@@ -377,15 +377,15 @@
    "positions": [
     "PG"
    ],
-   "value": 23.85,
+   "value": 22.7,
    "info": {
-    "since": "2026-12-24",
-    "min_date": "2026-12-26",
-    "max_date": "2026-12-26",
-    "text": "Hyland will make his return from a one-game absence due to a sprained right ankle.",
+    "since": "2027-01-01",
+    "min_date": "2027-01-07",
+    "max_date": "2027-01-07",
+    "text": "It appears safe to at least rule Hyland out for both halves of the Timberwolves' back-to-back set Saturday and Sunday against the Spurs before the team heads back out on a three-game road trip, which begins Tuesday in Houston.",
     "kind": "weeks"
    },
-   "headline": "Hyland (ankle) is available for Wednesday's game against Milwaukee."
+   "headline": "Hyland (ankle) is out for Saturday's game against the Pacers."
   },
   "4395651": {
    "player_id": 4395651,
@@ -459,6 +459,59 @@
    },
    "headline": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN."
   },
+  "2581018": {
+   "player_id": 2581018,
+   "name": "Kentavious Caldwell-Pope",
+   "pro_team_id": 20,
+   "positions": [
+    "SF",
+    "SG"
+   ],
+   "value": 13.78,
+   "info": {
+    "since": "2026-12-17",
+    "min_date": "2027-01-02",
+    "max_date": "2027-01-02",
+    "text": "Caldwell-Pope will head back to a reserve role due to the return of Jaylen Brown (hamstring) from an eight-game absence.",
+    "kind": "weeks"
+   },
+   "headline": "Caldwell-Pope will come off the bench during Thursday's game against Dallas."
+  },
+  "2990992": {
+   "player_id": 2990992,
+   "name": "Marcus Smart",
+   "pro_team_id": 10,
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "value": 16.92,
+   "info": {
+    "since": "2027-01-02",
+    "min_date": "2027-01-04",
+    "max_date": "2027-01-04",
+    "text": "Kevin Durant (rest) and Fred VanVleet (knee) are both returning from one-game absences, leaving Reed Sheppard as the primary option to absorb additional minutes in the backcourt.",
+    "kind": "weeks"
+   },
+   "headline": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com."
+  },
+  "3134908": {
+   "player_id": 3134908,
+   "name": "Jakob Poeltl",
+   "pro_team_id": 28,
+   "positions": [
+    "C"
+   ],
+   "value": 30.02,
+   "info": {
+    "since": "2026-12-31",
+    "min_date": "2027-01-06",
+    "max_date": "2027-01-06",
+    "text": "Poeltl has been quite productive since returning from a three-game absence.",
+    "kind": "weeks"
+   },
+   "headline": "Poeltl finished Wednesday's 113-100 victory over the Wizards with 19 points (9-14 FG, 1-3 FT), nine rebounds, two assists and one steal over 31 minutes."
+  },
   "4278078": {
    "player_id": 4278078,
    "name": "P.J. Washington",
@@ -476,6 +529,23 @@
     "kind": "weeks"
    },
    "headline": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
+  },
+  "4396907": {
+   "player_id": 4396907,
+   "name": "Darius Garland",
+   "pro_team_id": 12,
+   "positions": [
+    "PG"
+   ],
+   "value": 34.98,
+   "info": {
+    "since": "2026-12-31",
+    "min_date": "2027-01-06",
+    "max_date": "2027-01-06",
+    "text": "Garland was under a minutes restriction in his return from a three-game absence due to an ankle injury, but he was still able to lead the Clippers in scoring.",
+    "kind": "weeks"
+   },
+   "headline": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland."
   },
   "4566434": {
    "player_id": 4566434,
